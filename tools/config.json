@@ -1,0 +1,33 @@
+{
+ "n": 6069,
+ "name": "Neighborhood Schools & Courses Guide",
+ "function": "Guide to public libraries and study rooms",
+ "palette": "#60a5fa",
+ "layout": "library",
+ "port": 60690,
+ "defaults": [
+  24.0,
+  8.0,
+  1.0,
+  10.0
+ ],
+ "result": [
+  16.0,
+  1.6,
+  18.0,
+  33.33
+ ],
+ "inputs": [
+  "Public libraries and study rooms to guide",
+  "Already visited and noted",
+  "Places added per week",
+  "Weeks of guide building"
+ ],
+ "outputs": [
+  "Places still to add",
+  "Needed per week",
+  "Projected places in guide",
+  "Guide progress (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 34 h72 M30 34 v62 M90 34 v62 M22 96 h76\" stroke=\"#60a5fa\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M42 84 V48 M56 84 V48 M70 84 V48\" stroke=\"#60a5fa\" stroke-width=\"9\"/><path d=\"M60 14 l34 12 H26 Z\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"5\" stroke-linejoin=\"round\"/></svg>"
+}
