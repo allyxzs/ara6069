@@ -1,0 +1,10 @@
+name: ara6069
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Neighborhood Schools & Courses Guide — Guide to public libraries and study rooms (ARA 6069, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6069:
+    main: src/main.cr
